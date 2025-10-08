@@ -1,0 +1,51 @@
+[0.008s] Invoking command in '/home/gaoduan/code/chapt6_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/gaoduan/code/chapt6_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/gaoduan/code/chapt6_ws/install/fishbot_description
+[0.298s] -- The C compiler identification is GNU 13.3.0
+[1.587s] -- The CXX compiler identification is GNU 13.3.0
+[3.043s] -- Detecting C compiler ABI info
+[3.614s] -- Detecting C compiler ABI info - done
+[3.621s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.629s] -- Detecting C compile features
+[3.630s] -- Detecting C compile features - done
+[3.814s] -- Detecting CXX compiler ABI info
+[4.282s] -- Detecting CXX compiler ABI info - done
+[4.286s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.286s] -- Detecting CXX compile features
+[4.286s] -- Detecting CXX compile features - done
+[4.301s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.379s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[4.455s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.521s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.521s] -- Configured 'flake8' exclude dirs and/or files: 
+[4.521s] -- Added test 'lint_cmake' to check CMake code style
+[4.522s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.523s] -- Added test 'xmllint' to check XML markup files
+[4.525s] -- Configuring done (4.5s)
+[4.528s] -- Generating done (0.0s)
+[4.529s] -- Build files have been written to: /home/gaoduan/code/chapt6_ws/build/fishbot_description
+[4.532s] Invoked command in '/home/gaoduan/code/chapt6_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/gaoduan/code/chapt6_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/gaoduan/code/chapt6_ws/install/fishbot_description
+[4.533s] Invoking command in '/home/gaoduan/code/chapt6_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/gaoduan/code/chapt6_ws/build/fishbot_description -- -j32 -l32
+[4.552s] Invoked command in '/home/gaoduan/code/chapt6_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/gaoduan/code/chapt6_ws/build/fishbot_description -- -j32 -l32
+[4.556s] Invoking command in '/home/gaoduan/code/chapt6_ws/build/fishbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/gaoduan/code/chapt6_ws/build/fishbot_description
+[4.560s] -- Install configuration: ""
+[4.560s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf
+[4.560s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.pdf
+[4.560s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.gv
+[4.560s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.urdf
+[4.560s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/launch
+[4.561s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/launch/display_robot.launch.py
+[4.561s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/ament_index/resource_index/package_run_dependencies/fishbot_description
+[4.561s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/ament_index/resource_index/parent_prefix_path/fishbot_description
+[4.561s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.sh
+[4.561s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.dsv
+[4.562s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/path.sh
+[4.562s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/path.dsv
+[4.562s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.bash
+[4.562s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.sh
+[4.562s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.zsh
+[4.562s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.dsv
+[4.562s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/package.dsv
+[4.562s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/ament_index/resource_index/packages/fishbot_description
+[4.562s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig.cmake
+[4.563s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig-version.cmake
+[4.563s] -- Installing: /home/gaoduan/code/chapt6_ws/install/fishbot_description/share/fishbot_description/package.xml
+[4.564s] Invoked command in '/home/gaoduan/code/chapt6_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/gaoduan/code/chapt6_ws/build/fishbot_description
